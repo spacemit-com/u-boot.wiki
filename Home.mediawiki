@@ -37,7 +37,7 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 | Basic DT || 20260510 || Pending || https://lists.denx.de/pipermail/u-boot/2026-May/617974.html || N/A || Guodong || Prerequisite of other patches
 Switch to upstream DTS
 |-
-| Clock || m/d || Pending  || https://security.feishu.cn/link/safety?target=https%3A%2F%2Flists.denx.de%2Fpipermail%2Fu-boot%2F2026-May%2F619045.html&scene=ccm&logParams=%7B%22location%22%3A%22ccm_sheet%22%7D&lang=zh-CN&from=from_parent_sheet || N/A || Haylen Chu and Eric ||
+| Clock || m/d || Pending  || https://lists.denx.de/pipermail/u-boot/2026-May/619045.html || N/A || Haylen Chu and Eric ||
 |-
 | Pinctrl || m/d || Pending || https://lists.denx.de/pipermail/u-boot/2026-May/619045.html || N/A || Yixun Lan and Eric ||
 |-
