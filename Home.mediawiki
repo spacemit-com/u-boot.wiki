@@ -45,7 +45,7 @@ Switch to upstream DTS
 |-
 | UART || m/d || Pending || https://lists.denx.de/pipermail/u-boot/2026-May/619045.html || N/A || Eric ||
 |-
-| SPL || m/d || Pending || https://lists.denx.de/pipermail/u-boot/2026-May/619045.html || N/A || Eric ||
+| SPL || 01/17,2026 || Review || [https://lists.denx.de/pipermail/u-boot/2026-May/619045.html v4 05/19,2026] || N/A || Eric ||
 |-
 | DDR init || m/d || Pending || https://lists.denx.de/pipermail/u-boot/2026-May/619045.html || N/A || Eric ||
 |-
