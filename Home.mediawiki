@@ -53,7 +53,7 @@ Switch to upstream DTS
 |-
 | SPI/QSPI || m/d || The v3 round is pending in internal review || https://lists.denx.de/pipermail/u-boot/2026-May/619222.html || N/A || Eric ||
 |-
-| MMC/SD || m/d || N/A || x || N/A || - ||
+| MMC/SD || 06/12,2026 || Review || https://lists.denx.de/pipermail/u-boot/2026-June/621892.html || N/A || Raymond ||
 |-
 | USB || m/d || N/A || x || N/A || - ||
 |-
