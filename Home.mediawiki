@@ -54,13 +54,17 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | SPI/QSPI || 04/22,2026 || '''Merged''' || [https://lore.kernel.org/all/20260611141811.68904-4-raymondmaoca@gmail.com/ v3 06/11,2026] || [https://github.com/u-boot/u-boot/commit/fed0b43917569b75597af03eaa7c3e26876e2834 v2026.10] || Raymond Mao ||
 |-
-| MMC/SD || 06/12,2026 || Review ||  || N/A || Raymond ||
+| I2C || 04/22,2026 || '''Merged''' || N/A || N/A || Raymond Mao ||
+|-
+| PMIC / Regulator || 04/22,2026 || '''Merged''' || N/A || N/A || Raymond Mao ||
+|-
+| MMC/SD || 06/12,2026 || Review || N/A || N/A || Raymond Mao ||
 |-
 | USB || m/d || N/A || x || N/A || - ||
 |-
 | Ethernet || m/d || N/A || x || N/A || - ||
 |-
-| PCIe || 07/05,2026 || Review || x || N/A || - ||
+| PCIe || 07/05,2026 || Review || x || N/A || Eric Chung ||
 |}
 
 === K3 SoC ===
