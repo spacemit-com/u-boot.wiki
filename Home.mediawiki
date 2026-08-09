@@ -60,7 +60,7 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | Ethernet || m/d || N/A || x || N/A || - ||
 |-
-| PCIe || m/d || N/A || x || N/A || - ||
+| PCIe || 07/05,2026 || Review || x || N/A || - ||
 |}
 
 === K3 SoC ===
