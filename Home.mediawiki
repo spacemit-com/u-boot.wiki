@@ -76,11 +76,13 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | Basic DT || m/d || N/A || x || N/A || - ||
 |-
-| Clock || m/d || N/A || x || N/A || - ||
+| Clock || 08/25,2026 || Review || [https://lore.kernel.org/all/20260825-01-k3-clock-reset-support-v1-0-c430253e759c@kernel.org v1 08/25,2026] || dlan || - ||
 |-
-| Pinctrl || m/d || N/A || x || N/A || - ||
+| Reset || 08/25,2026 || Review || [https://lore.kernel.org/all/20260825-01-k3-clock-reset-support-v1-0-c430253e759c@kernel.org v1 08/25,2026]  || dlan || - ||
 |-
-| GPIO || m/d || N/A || x || N/A || - ||
+| Pinctrl || 08/20,2026 || Review || [https://lore.kernel.org/all/20260820-01-k3-pinctrl-support-v1-0-b54a2450c895@kernel.org v1 08/20,2026]  || dlan || - ||
+|-
+| GPIO || 08/22,2026 || Review || [https://lore.kernel.org/all/20260822-01-gpio-pinctrl-support-v1-1-6be2f4c71c5d@kernel.org v1 08/22,2026] || dlan || - ||
 |-
 | UART || m/d || N/A || x || N/A || - ||
 |-
