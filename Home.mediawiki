@@ -76,17 +76,17 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | Basic DT || m/d || N/A || x || N/A || - ||
 |-
-| Tools || 08/22,2026 || Review || [https://lore.kernel.org/all/20260822-spacemit-aihd-v1-0-bf4c41993891@pigmoral.tech v1 08/22,2026] || junhui || - ||
+| Tools || 08/22,2026 || Review || [https://lore.kernel.org/all/20260822-spacemit-aihd-v1-0-bf4c41993891@pigmoral.tech v1 08/22,2026] || N/A || junhui ||
 |-
-| Clock || 08/25,2026 || Review || [https://lore.kernel.org/all/20260825-01-k3-clock-reset-support-v1-0-c430253e759c@kernel.org v1 08/25,2026] || dlan || - ||
+| Clock || 08/25,2026 || Review || [https://lore.kernel.org/all/20260825-01-k3-clock-reset-support-v1-0-c430253e759c@kernel.org v1 08/25,2026] || N/A || dlan ||
 |-
-| Reset || 08/25,2026 || Review || [https://lore.kernel.org/all/20260825-01-k3-clock-reset-support-v1-0-c430253e759c@kernel.org v1 08/25,2026]  || dlan || - ||
+| Reset || 08/25,2026 || Review || [https://lore.kernel.org/all/20260825-01-k3-clock-reset-support-v1-0-c430253e759c@kernel.org v1 08/25,2026]  || N/A || dlan ||
 |-
-| Pinctrl || 08/20,2026 || Review || [https://lore.kernel.org/all/20260820-01-k3-pinctrl-support-v1-0-b54a2450c895@kernel.org v1 08/20,2026]  || dlan || - ||
+| Pinctrl || 08/20,2026 || Review || [https://lore.kernel.org/all/20260820-01-k3-pinctrl-support-v1-0-b54a2450c895@kernel.org v1 08/20,2026]  || N/A || dlan ||
 |-
-| GPIO || 08/22,2026 || Review || [https://lore.kernel.org/all/20260822-01-gpio-pinctrl-support-v1-1-6be2f4c71c5d@kernel.org v1 08/22,2026] || dlan || - ||
+| GPIO || 08/22,2026 || Review || [https://lore.kernel.org/all/20260822-01-gpio-pinctrl-support-v1-1-6be2f4c71c5d@kernel.org v1 08/22,2026] || N/A || dlan ||
 |-
-| I2C || 08/14,2026 || '''Merged''' || [https://lore.kernel.org/all/20260815-k1-i2c-fix-v2-0-7d2a48607233@pigmoral.tech v2 08/15,2026] || junhui || - ||
+| I2C || 08/14,2026 || '''Merged''' || [https://lore.kernel.org/all/20260815-k1-i2c-fix-v2-0-7d2a48607233@pigmoral.tech v2 08/15,2026] || N/A || junhui ||
 |-
 | UART || m/d || N/A || x || N/A || - ||
 |-
