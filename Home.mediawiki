@@ -102,7 +102,7 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | USB || m/d || N/A || x || N/A || - ||
 |-
-| Ethernet || m/d || N/A || x || N/A || - ||
+| Ethernet || 09/24,2026 || Review || [https://lore.kernel.org/spacemit/20260924-02-k3-ethernet-support-v1-0-b8e1fafc9249@kernel.org v1 09/24,2026] || N/A || dlan ||
 |-
 | PCIe || m/d || N/A || x || N/A || - ||
 |-
