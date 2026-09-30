@@ -56,13 +56,13 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | I2C || 04/22,2026 || '''Merged''' || [https://lore.kernel.org/all/20260630-m1-v1-8-83f13347b3ba@riscstar.com/ v5 06/30,2026] || [https://github.com/u-boot/u-boot/commit/271546fb8e547231323503410a6e11f016da1f5e v2026.10] || Raymond Mao ||
 |-
-| MMC/SD || 06/12,2026 || Review || [https://lore.kernel.org/all/20260905-m4-v11-0-235eacd94fe0@riscstar.com/ v11 09/05,2026] || N/A || Eric Chung ||
+| MMC/SD || 06/12,2026 || '''Merged''' || [https://lore.kernel.org/all/20260912-m4-v13-0-71043b29630f@riscstar.com/ v13 09/12,2026] || v2027.01 || Eric Chung ||
 |-
 | USB || m/d || N/A || x || N/A || - ||
 |-
 | Ethernet || m/d || N/A || x || N/A || - ||
 |-
-| PCIe || 07/05,2026 || Review || [https://lore.kernel.org/all/20260705-pci-v1-0-beca83440a27@riscstar.com/ v1 07/05,2026] || N/A || Eric Chung ||
+| PCIe || 07/05,2026 || '''Merged''' || [https://patch.msgid.link/20260913-pci-v2-0-4fa1a8b5de06@riscstar.com v2 09/13,2026] || v2027.01 || Eric Chung ||
 |}
 
 === K3 SoC ===
