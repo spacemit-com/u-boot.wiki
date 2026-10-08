@@ -60,7 +60,7 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | USB || m/d || N/A || x || N/A || - ||
 |-
-| Ethernet || m/d || N/A || x || N/A || - ||
+| Ethernet || m/d || WIP || x || N/A || dlan ||
 |-
 | PCIe || 07/05,2026 || '''Merged''' || [https://patch.msgid.link/20260913-pci-v2-0-4fa1a8b5de06@riscstar.com v2 09/13,2026] || v2027.01 || Eric Chung ||
 |}
@@ -92,13 +92,13 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | SPL || m/d || N/A || x || N/A || - ||
 |-
-| DDR init || m/d || N/A || x || N/A || - ||
+| DDR init || m/d || WIP || x || N/A || dlan ||
 |-
 !colspan="7" | Phase two
 |-
 | SPI/QSPI || m/d || N/A || x || N/A || - ||
 |-
-| MMC/SD || m/d || N/A || x || N/A || - ||
+| MMC/SD || m/d || WIP || x || N/A || dlan ||
 |-
 | USB || m/d || N/A || x || N/A || - ||
 |-
