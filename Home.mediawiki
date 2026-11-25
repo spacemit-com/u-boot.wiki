@@ -60,9 +60,11 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | MMC/SD || 06/12,2026 || '''Merged''' || [https://lore.kernel.org/all/20260912-m4-v13-0-71043b29630f@riscstar.com/ v13 09/12,2026] || v2027.01 || Eric Chung ||
 |-
-| USB || m/d || N/A || x || N/A || - ||
+| USB || 10/06,2026 || '''Merged''' || [https://lore.kernel.org/u-boot/cover.1792007916.git.DaveWK225@protonmail.com/ v3 10/14,2026] || v2027.01 || Dave Klotz ||
 |-
-| Ethernet || m/d || WIP || x || N/A || dlan ||
+| USB onboard hub || 10/26,2026 || '''Queued''' || [https://lore.kernel.org/u-boot/20261113031613.435429-1-alan.tseng.cs@gmail.com/ v2 11/13,2026] || N/A || Hung-Chun Tseng || VL817 onboard-hub for K1 boards
+|-
+| Ethernet || 10/02,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261120-b4-k1-emac-v3-1-120679f97b45@gmail.com/ v3 11/20,2026] || N/A || Zixian Zeng ||
 |-
 | PCIe || 07/05,2026 || '''Merged''' || [https://patch.msgid.link/20260913-pci-v2-0-4fa1a8b5de06@riscstar.com v2 09/13,2026] || v2027.01 || Eric Chung ||
 |}
@@ -76,23 +78,23 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 !colspan="7" | Phase one
 |-
-| Basic DT || m/d || N/A || x || N/A || - ||
+| Basic DT || 10/29,2026 || '''Merged''' || [https://lore.kernel.org/u-boot/20261116102653.36927-1-e@freeshell.de/ v3, 11/16,2026] || v2027.01 || E Shattow ||
 |-
-| Tools || 08/22,2026 || '''Merged''' || [https://patch.msgid.link/20261010-spacemit-aihd-v4-1-e7152ae4d71a@pigmoral.tech v4 10/10,2026] || N/A || junhui ||
+| Tools || 08/22,2026 || '''Merged''' || [https://patch.msgid.link/20261010-spacemit-aihd-v4-1-e7152ae4d71a@pigmoral.tech v4 10/10,2026] || v2027.01 || junhui ||
 |-
-| Clock || 08/25,2026 || '''Merged''' || [https://patch.msgid.link/20260923-01-k3-clock-reset-support-v2-8-6ec0abb1c7b5@kernel.org v2 09/23,2026] || N/A || dlan ||
+| Clock || 08/25,2026 || '''Merged''' || [https://patch.msgid.link/20260923-01-k3-clock-reset-support-v2-8-6ec0abb1c7b5@kernel.org v2 09/23,2026] || v2027.01 || dlan ||
 |-
-| Reset || 08/25,2026 || '''Merged''' || [https://patch.msgid.link/20260923-01-k3-clock-reset-support-v2-8-6ec0abb1c7b5@kernel.org v2 09/23,2026]  || N/A || dlan ||
+| Reset || 08/25,2026 || '''Merged''' || [https://patch.msgid.link/20260923-01-k3-clock-reset-support-v2-8-6ec0abb1c7b5@kernel.org v2 09/23,2026]  || v2027.01 || dlan ||
 |-
-| Pinctrl || 08/20,2026 || '''Merged''' || [https://lore.kernel.org/all/20260923-01-k3-pinctrl-support-v2-2-e76a917ee252@kernel.org/ v2 09/23,2026]  || N/A || dlan ||
+| Pinctrl || 08/20,2026 || '''Merged''' || [https://lore.kernel.org/all/20260923-01-k3-pinctrl-support-v2-2-e76a917ee252@kernel.org/ v2 09/23,2026]  || v2027.01 || dlan ||
 |-
-| GPIO || 08/22,2026 || '''Merged''' || [https://lore.kernel.org/all/20260822-01-gpio-pinctrl-support-v1-1-6be2f4c71c5d@kernel.org v1 08/22,2026] || N/A || dlan ||
+| GPIO || 08/22,2026 || '''Merged''' || [https://lore.kernel.org/all/20260822-01-gpio-pinctrl-support-v1-1-6be2f4c71c5d@kernel.org v1 08/22,2026] || v2027.01 || dlan ||
 |-
-| I2C || 08/14,2026 || '''Merged''' || [https://lore.kernel.org/all/20260815-k1-i2c-fix-v2-0-7d2a48607233@pigmoral.tech v2 08/15,2026] || N/A || junhui ||
+| I2C || 08/14,2026 || '''Merged''' || [https://lore.kernel.org/all/20260815-k1-i2c-fix-v2-0-7d2a48607233@pigmoral.tech v2 08/15,2026] || v2027.01 || junhui ||
 |-
-| UART || m/d || N/A || x || N/A || - ||
+| UART || 09/23,2026 || '''Merged''' || [https://lore.kernel.org/u-boot/20261007-00-basic-spacemit-k3-v4-1-c44d09937088@kernel.org/ v4 10/07,2026] || v2027.01 || dlan || compatible "intel,xscale-uart"
 |-
-| SPL || m/d || N/A || x || N/A || - ||
+| SPL || 11/06,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261106-k3-ddr-v1-0-1e60e1d78020@pigmoral.tech/ v1 11/06,2026] || N/A || junhui ||
 |-
 | DDR init || 11/06,2026 || Review || [https://lore.kernel.org/all/20261106-k3-ddr-v1-0-1e60e1d78020@pigmoral.tech v1 11/06,2026] || N/A || junhui ||
 |-
