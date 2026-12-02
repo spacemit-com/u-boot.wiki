@@ -34,7 +34,7 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 !colspan="7" | Phase one
 |-
-| Basic DT || 07/14,2024 || '''Merged'''|| [https://lore.kernel.org/all/20241215-pickup-bpif3-v8-1-c78b96b9927b@gmail.com/ v8 12/15,2024] || [https://github.com/u-boot/u-boot/commit/1cd239f44438b96acf24a7425aae790cd3f91d66  v2025.01] || Kongyang Liu || 
+| Basic DT || 07/14,2024 || '''Merged'''|| [https://lore.kernel.org/all/20241215-pickup-bpif3-v8-1-c78b96b9927b@gmail.com/ v8&nbsp;12/15,2024] || [https://github.com/u-boot/u-boot/commit/1cd239f44438b96acf24a7425aae790cd3f91d66  v2025.01] || Kongyang Liu || 
 |-
 | Clock || 01/17,2026 || '''Merged'''  || [https://lore.kernel.org/all/20260325223232.1553212-8-raymondmaoca@gmail.com/ v3 03/25,2026] || [https://github.com/u-boot/u-boot/commit/3aa2882a3e1a72dbc597022c4f1a093e00c2400e v2026.10] || Raymond Mao ||
 |-
