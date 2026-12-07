@@ -66,7 +66,7 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | USB onboard hub || 10/26,2026 || '''Queued''' || [https://lore.kernel.org/u-boot/20261113031613.435429-1-alan.tseng.cs@gmail.com/ v2 11/13,2026] || N/A || Hung-Chun Tseng || VL817 onboard-hub for K1 boards
 |-
-| Ethernet || 10/02,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261120-b4-k1-emac-v3-1-120679f97b45@gmail.com/ v3 11/20,2026] || N/A || Zixian Zeng ||
+| Ethernet || 10/02,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261129-b4-k1-emac-v4-0-3df1a62ad0bb@gmail.com/ v4 11/29,2026] || N/A || Zixian Zeng ||
 |-
 | PCIe || 07/05,2026 || '''Merged''' || [https://patch.msgid.link/20260913-pci-v2-0-4fa1a8b5de06@riscstar.com v2 09/13,2026] || v2027.01 || Eric Chung ||
 |}
@@ -96,9 +96,10 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | UART || 09/23,2026 || '''Merged''' || [https://lore.kernel.org/u-boot/20261007-00-basic-spacemit-k3-v4-1-c44d09937088@kernel.org/ v4 10/07,2026] || v2027.01 || dlan || compatible "intel,xscale-uart"
 |-
-| SPL || 11/06,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261106-k3-ddr-v1-0-1e60e1d78020@pigmoral.tech/ v1 11/06,2026] || N/A || junhui ||
+| SPL || 11/06,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261203-k3-boot-dev-v1-0-d4170d0250ee@pigmoral.tech/ v1 12/03,2026] || N/A || junhui || SPL boot device detection and YMODEM loading
 |-
-| DDR init || 11/06,2026 || Review || [https://lore.kernel.org/all/20261106-k3-ddr-v1-0-1e60e1d78020@pigmoral.tech v1 11/06,2026] || N/A || junhui ||
+| DDR init || 11/06,2026 || Review || [https://lore.kernel.org/u-boot/20261203-k3-ddr-v2-0-44ee34164537@pigmoral.tech/ v2 12/03,2026] || N/A || junhui || LPDDR5 initialization
+|-
 |-
 !colspan="7" | Phase two
 |-
