@@ -50,7 +50,7 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 | DDR init || 01/17,2026 || '''Merged''' || [https://lore.kernel.org/all/20260325223232.1553212-14-raymondmaoca@gmail.com/ v3 03/25,2026] || [https://github.com/u-boot/u-boot/commit/83026cf8f90b04ff02eede32cd646c2e961ccdbf v2026.10] || Raymond Mao ||
 |-
-| OpenSource DDR init || 11/21,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261121185739.531651-1-thallescampagnani@gmail.com/ RFC 11/21,2026] || N/A || Thalles Campagnani || native SPL DDR driver instead of blob
+| OpenSource DDR init || 11/21,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261121185739.531651-1-thallescampagnani@gmail.com/ RFC&nbsp;11/21,2026] || N/A || Thalles&nbsp;Campagnani || native SPL DDR driver instead of blob
 |-
 | SPL GPIO/Pinctrl || 10/29,2026 || Review || [https://lore.kernel.org/u-boot/20261127103030.4647-1-linux.amoon@gmail.com/ v3 11/27,2026] || N/A || Anand Moon || GPIO/pinctrl/MMC UHS in SPL, multi-DTB SPL FIT
 |-
@@ -80,7 +80,7 @@ The branch starting with 'k1/' or 'k3/' prefix are used for individual feature o
 |-
 !colspan="7" | Phase one
 |-
-| Basic DT || 10/29,2026 || '''Merged''' || [https://lore.kernel.org/u-boot/20261116102653.36927-1-e@freeshell.de/ v3, 11/16,2026] || v2027.01 || E Shattow ||
+| Basic DT || 10/29,2026 || '''Merged''' || [https://lore.kernel.org/u-boot/20261116102653.36927-1-e@freeshell.de/ v3,&nbsp;11/16,2026] || v2027.01 || E&nbsp;Shattow ||
 |-
 | Tools || 08/22,2026 || '''Merged''' || [https://patch.msgid.link/20261010-spacemit-aihd-v4-1-e7152ae4d71a@pigmoral.tech v4 10/10,2026] || v2027.01 || junhui ||
 |-
