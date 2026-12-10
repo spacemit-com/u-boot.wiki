@@ -15,13 +15,15 @@ __TOC__
 
 == Branch Management ==
 
-The two branches below will accept patches which sent to U-Boot git tree, and eventually included into upstream U-Boot.
+SpacemiT U-Boot branches are maintained in the [https://git.u-boot-project.org/u-boot/custodians/u-boot-spacemit SpacemiT U-Boot custodian tree].
 
-* '''fixes''': For collecting critical bug fixes
-* '''for-next''': For accepting new features, usually it's a branch merged with various subsystem patches
-** Note: it will be forced pushed regularly!
+* [https://git.u-boot-project.org/u-boot/custodians/u-boot-spacemit/-/tree/for-next for-next]: new features, usually a branch merged with various subsystem patche.
 
-The branch starting with 'k1/' or 'k3/' prefix are used for individual feature or testing only, it's not a stable or permanent branch.
+Branches starting with the 'k1/' or 'k3/' prefix are used for individual feature or testing only, they are not stable or permanent.
+
+To fetch a branch into an existing U-Boot tree, e.g. '''for-next''':
+* <code>git remote add spacemit https://git.u-boot-project.org/u-boot/custodians/u-boot-spacemit.git</code>
+* <code>git fetch spacemit for-next</code>
 
 == Upstream Status ==
 
