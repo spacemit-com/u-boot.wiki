@@ -54,7 +54,7 @@ To fetch a branch into an existing U-Boot tree, e.g. '''for-next''':
 |-
 | OpenSource DDR init || 11/21,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261121185739.531651-1-thallescampagnani@gmail.com/ RFC&nbsp;11/21,2026] || N/A || Thalles&nbsp;Campagnani || native SPL DDR driver instead of blob
 |-
-| SPL GPIO/Pinctrl || 10/29,2026 || Review || [https://lore.kernel.org/u-boot/20261127103030.4647-1-linux.amoon@gmail.com/ v3 11/27,2026] || N/A || Anand Moon || GPIO/pinctrl/MMC UHS in SPL, multi-DTB SPL FIT
+| SPL GPIO/Pinctrl || 10/29,2026 || '''Queued''' (subset) || [https://lore.kernel.org/u-boot/20261127103030.4647-1-linux.amoon@gmail.com/ v3 11/27,2026] || N/A || Anand Moon || GPIO/pinctrl/MMC UHS in SPL, multi-DTB SPL FIT; patches 04-06/13 queued in for-next
 |-
 !colspan="7" | Phase two
 |-
@@ -100,14 +100,13 @@ To fetch a branch into an existing U-Boot tree, e.g. '''for-next''':
 |-
 | SPL || 11/06,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261203-k3-boot-dev-v1-0-d4170d0250ee@pigmoral.tech/ v1 12/03,2026] || N/A || junhui || SPL boot device detection and YMODEM loading
 |-
-| DDR init || 11/06,2026 || Review || [https://lore.kernel.org/u-boot/20261203-k3-ddr-v2-0-44ee34164537@pigmoral.tech/ v2 12/03,2026] || N/A || junhui || LPDDR5 initialization
-|-
+| DDR init || 11/06,2026 || Review || [https://lore.kernel.org/u-boot/20261210-k3-ddr-v3-0-291af23695f7@pigmoral.tech/ v3 12/10,2026] || N/A || junhui || LPDDR5 initialization
 |-
 !colspan="7" | Phase two
 |-
 | SPI/QSPI || m/d || N/A || x || N/A || - ||
 |-
-| MMC/SD || m/d || WIP || x || N/A || dlan ||
+| MMC/SD || 11/21,2026 || '''Queued''' || [https://lore.kernel.org/u-boot/20261121-05-spacemit-k3-sdhci-v1-1-0c9eff3d6b71@kernel.org/ v1 11/21,2026] || N/A || dlan || K3 SDHCI compatible for eMMC and SD
 |-
 | USB || m/d || N/A || x || N/A || - ||
 |-
@@ -115,7 +114,7 @@ To fetch a branch into an existing U-Boot tree, e.g. '''for-next''':
 |-
 | PCIe || m/d || N/A || x || N/A || - ||
 |-
-| UFS || m/d || N/A || x || N/A || - ||
+| UFS || 12/07,2026 || Review || [https://lore.kernel.org/u-boot/20261211-k3-pico-itx-add-ufs-support-v3-0-5623243c47e6@baylibre.com/ v3 12/11,2026] || N/A || Julien Stephan || Pico-ITX UFS host controller
 |}
 
 == Boards ==
