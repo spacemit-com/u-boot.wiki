@@ -40,6 +40,8 @@ To fetch a branch into an existing U-Boot tree, e.g. '''for-next''':
 |-
 | Clock || 01/17,2026 || '''Merged'''  || [https://lore.kernel.org/all/20260325223232.1553212-8-raymondmaoca@gmail.com/ v3 03/25,2026] || [https://github.com/u-boot/u-boot/commit/3aa2882a3e1a72dbc597022c4f1a093e00c2400e v2026.10] || Raymond Mao ||
 |-
+| QSPI clock (SPL) || 12/11,2026 || '''Merged''' || [https://lore.kernel.org/u-boot/20261215-06-k1-qspl-spl-clk-v2-1-64c8f5ebb37e@kernel.org/ v2 12/15,2026] || [https://github.com/u-boot/u-boot/commit/7633fcc17c95ff72c5d67ef851b73549480594da v2027.01] || dlan || QSPI clock for SPL boot
+|-
 | Reset || 05/10,2026 || '''Merged''' || [https://lore.kernel.org/all/20260526-b4-k1-clk-reset-upstream-dts-v2-2-af815e362b0c@riscstar.com/ v2 05/26,2025] || [https://github.com/u-boot/u-boot/commit/daa9b916a603e72b377b66dba435b8a01dec0f83 v2026.10] || Raymond Mao ||
 |-
 | Pinctrl || 04/22,2026 || '''Merged'''|| [https://lore.kernel.org/all/20260611141811.68904-8-raymondmaoca@gmail.com/ v3 06/11,2026] || [https://github.com/u-boot/u-boot/commit/0b753e4021613bbbd34b3879e8fb0486dfa25785 v2026.10] || Raymond Mao ||
@@ -52,7 +54,7 @@ To fetch a branch into an existing U-Boot tree, e.g. '''for-next''':
 |-
 | DDR init || 01/17,2026 || '''Merged''' || [https://lore.kernel.org/all/20260325223232.1553212-14-raymondmaoca@gmail.com/ v3 03/25,2026] || [https://github.com/u-boot/u-boot/commit/83026cf8f90b04ff02eede32cd646c2e961ccdbf v2026.10] || Raymond Mao ||
 |-
-| OpenSource DDR init || 11/21,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261121185739.531651-1-thallescampagnani@gmail.com/ RFC&nbsp;11/21,2026] || N/A || Thalles&nbsp;Campagnani || native SPL DDR driver instead of blob
+| OpenSource DDR init || 11/21,2026 || Review || [https://lore.kernel.org/u-boot/20261121185739.531651-1-thallescampagnani@gmail.com/ RFC&nbsp;11/21,2026] || N/A || Thalles&nbsp;Campagnani || native SPL DDR driver instead of blob
 |-
 | SPL GPIO/Pinctrl || 10/29,2026 || '''Queued''' (subset) || [https://lore.kernel.org/u-boot/20261127103030.4647-1-linux.amoon@gmail.com/ v3 11/27,2026] || N/A || Anand Moon || GPIO/pinctrl/MMC UHS in SPL, multi-DTB SPL FIT; patches 04-06/13 queued in for-next
 |-
@@ -68,7 +70,7 @@ To fetch a branch into an existing U-Boot tree, e.g. '''for-next''':
 |-
 | USB onboard hub || 10/26,2026 || '''Queued''' || [https://lore.kernel.org/u-boot/20261113031613.435429-1-alan.tseng.cs@gmail.com/ v2 11/13,2026] || N/A || Hung-Chun Tseng || VL817 onboard-hub for K1 boards
 |-
-| Ethernet || 10/02,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261129-b4-k1-emac-v4-0-3df1a62ad0bb@gmail.com/ v4 11/29,2026] || N/A || Zixian Zeng ||
+| Ethernet || 10/02,2026 || Review || [https://lore.kernel.org/u-boot/20261219-b4-k1-emac-v5-0-3c0fd2718feb@gmail.com/ v5 12/19,2026] || N/A || Zixian Zeng ||
 |-
 | PCIe || 07/05,2026 || '''Merged''' || [https://patch.msgid.link/20260913-pci-v2-0-4fa1a8b5de06@riscstar.com v2 09/13,2026] || v2027.01 || Eric Chung ||
 |}
@@ -98,7 +100,7 @@ To fetch a branch into an existing U-Boot tree, e.g. '''for-next''':
 |-
 | UART || 09/23,2026 || '''Merged''' || [https://lore.kernel.org/u-boot/20261007-00-basic-spacemit-k3-v4-1-c44d09937088@kernel.org/ v4 10/07,2026] || v2027.01 || dlan || compatible "intel,xscale-uart"
 |-
-| SPL || 11/06,2026 || '''Review''' || [https://lore.kernel.org/u-boot/20261203-k3-boot-dev-v1-0-d4170d0250ee@pigmoral.tech/ v1 12/03,2026] || N/A || junhui || SPL boot device detection and YMODEM loading
+| SPL || 11/06,2026 || Review || [https://lore.kernel.org/u-boot/20261203-k3-boot-dev-v1-0-d4170d0250ee@pigmoral.tech/ v1 12/03,2026] || N/A || junhui || SPL boot device detection and YMODEM loading
 |-
 | DDR init || 11/06,2026 || Review || [https://lore.kernel.org/u-boot/20261210-k3-ddr-v3-0-291af23695f7@pigmoral.tech/ v3 12/10,2026] || N/A || junhui || LPDDR5 initialization
 |-
@@ -110,11 +112,13 @@ To fetch a branch into an existing U-Boot tree, e.g. '''for-next''':
 |-
 | USB || m/d || N/A || x || N/A || - ||
 |-
+| USB fastboot (SPL) || 12/16,2026 || Review || [https://lore.kernel.org/u-boot/20261216-k3-fastboot-v1-0-52556f105a5f@pigmoral.tech/ v1 12/16,2026] || N/A || junhui || USB fastboot in SPL and U-Boot proper
+|-
 | Ethernet || 09/24,2026 || '''Merged''' || [https://lore.kernel.org/spacemit/20260924-02-k3-ethernet-support-v1-0-b8e1fafc9249@kernel.org v1 09/24,2026] || N/A || dlan ||
 |-
-| PCIe || m/d || N/A || x || N/A || - ||
+| PCIe || 12/17,2026 || Review || [https://lore.kernel.org/u-boot/275CB84675F30260+202****5917.2239607-1-goumin@linux.spacemit.com/ v1 12/17,2026] || N/A || goumin || PCIe host controller + Combo PHY
 |-
-| UFS || 12/07,2026 || Review || [https://lore.kernel.org/u-boot/20261211-k3-pico-itx-add-ufs-support-v3-0-5623243c47e6@baylibre.com/ v3 12/11,2026] || N/A || Julien Stephan || Pico-ITX UFS host controller
+| UFS || 12/07,2026 || '''Queued''' || [https://lore.kernel.org/u-boot/20261211-k3-pico-itx-add-ufs-support-v3-0-5623243c47e6@baylibre.com/ v3 12/11,2026] || N/A || Julien Stephan || Pico-ITX UFS host controller
 |}
 
 == Boards ==
